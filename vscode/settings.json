@@ -1,0 +1,10 @@
+{
+  "terminal.integrated.localEchoLatencyThreshold": 0,
+  "terminal.integrated.gpuAcceleration": "on",
+  "terminal.integrated.shellIntegration.enabled": false,
+  "terminal.integrated.smoothScrolling": false,
+  "workbench.colorTheme": "Default Dark Modern",
+  "editor.fontSize": 14,
+  "editor.tabSize": 2,
+  "files.trimTrailingWhitespace": true
+}
