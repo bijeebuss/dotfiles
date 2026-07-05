@@ -30,4 +30,22 @@ done
 cp "$here/gitconfig" "$HOME/.gitconfig"
 echo "[dotfiles] wrote $HOME/.gitconfig"
 
+# --- zsh ----------------------------------------------------------------
+cp "$here/zshrc" "$HOME/.zshrc"
+echo "[dotfiles] wrote $HOME/.zshrc"
+
+# --- ssh key ------------------------------------------------------------
+# Generate a default ed25519 key if one doesn't exist yet. Home is on a
+# persistent volume, so this happens once per workspace, not every start.
+if [ ! -f "$HOME/.ssh/id_ed25519" ]; then
+  mkdir -p "$HOME/.ssh" && chmod 700 "$HOME/.ssh"
+  if ssh-keygen -t ed25519 -N "" -C "$(whoami)@$(hostname 2>/dev/null || echo coder)" \
+       -f "$HOME/.ssh/id_ed25519" >/dev/null 2>&1; then
+    echo "[dotfiles] generated new SSH key. Public key:"
+    cat "$HOME/.ssh/id_ed25519.pub"
+  fi
+else
+  echo "[dotfiles] SSH key already present, leaving it alone"
+fi
+
 echo "[dotfiles] done"
