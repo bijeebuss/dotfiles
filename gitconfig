@@ -1,3 +1,5 @@
 [user]
 	email = michael@welnick.net
 	name = Michael Welnick
+[init]
+	defaultBranch = master
