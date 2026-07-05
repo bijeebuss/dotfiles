@@ -26,4 +26,8 @@ for d in "$HOME/.vscode-server/data/Machine" "$HOME/.config/Code/User"; do
   fi
 done
 
+# --- git ----------------------------------------------------------------
+cp "$here/gitconfig" "$HOME/.gitconfig"
+echo "[dotfiles] wrote $HOME/.gitconfig"
+
 echo "[dotfiles] done"
