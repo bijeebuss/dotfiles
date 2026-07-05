@@ -1,6 +1,8 @@
 {
   "workbench.colorTheme": "Default Dark Modern",
   "window.autoDetectColorScheme": false,
+  "chat.disableAIFeatures": true,
+  "chat.commandCenter.enabled": false,
   "terminal.integrated.localEchoLatencyThreshold": 0,
   "terminal.integrated.gpuAcceleration": "on",
   "terminal.integrated.shellIntegration.enabled": false,
